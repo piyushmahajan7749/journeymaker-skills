@@ -57,7 +57,7 @@ Start with `journey-overview` above or choose any of these twelve skills indepen
 ## Optional next steps
 
 - [Request JourneyMaker early access](https://journeymaker.io/contact) to discuss bringing your overview into Studio.
-- [Subscribe to Game Thinking Insider](https://gamethinking.io/insider/) for weekly product design ideas.
+- [Subscribe to Game Thinking Insider](https://gamethinking.io/insider/) for weekly product design ideas. The subscription form also selects Game Thinking news and updates by default. Skip it if you don’t want those emails.
 
 You choose whether to submit either form. Neither choice is required for the overview. The skills do not collect addresses, enroll you, or send your draft to either form. [How opt-ins work](OPT-INS.md) · [Privacy](https://journeymaker.io/privacy)
 

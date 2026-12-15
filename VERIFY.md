@@ -14,7 +14,7 @@ Install the optional [JourneyMaker skill](skills/journeymaker). Give it the work
 
 - Start a new session with the full library. Ask `journey-task-flow` to map a failed booking. Check for a recovery step. Ask `journey-captions` for just the second frame. Check that the other frames stay unchanged.
 - Ask for the overview and both optional links. Check that the two destinations are distinct and the links appear outside the saved map. Decline both and request a revision. The offers should stay dismissed and no contact details should be requested.
-- Open the links if you want to inspect the forms. You can leave both pages without submitting. Neither form grants Studio access.
+- Open the links if you want to inspect the forms. You can leave both pages without submitting. The newsletter offer should disclose the news and updates preference. Neither form grants Studio access.
 - With no server configured, ask `journeymaker` to prepare a local draft. It should stop with the file. A request to save online needs an authorized connection.
 
 ## Only if you choose to connect
