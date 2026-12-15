@@ -1,0 +1,3 @@
+interface:
+  display_name: "Journey Overview"
+  short_description: "Map a customer journey in one local Markdown page"

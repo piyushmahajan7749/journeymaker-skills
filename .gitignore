@@ -1,0 +1,16 @@
+# Keep personal drafts, local settings, raw archives and screenshots private.
+.env*
+.mcp.json
+.codex/
+.claude/
+.agents/
+*.mhtml
+*.mht
+*.png
+*.jpg
+*.jpeg
+*.webp
+journey-overview.md
+journey-context.json
+preview-draft.json
+.DS_Store

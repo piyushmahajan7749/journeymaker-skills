@@ -1,0 +1,52 @@
+{
+  "name": "FocusPad • Finish one task",
+  "stages": [
+    {
+      "name": "Discover",
+      "scenes": [
+        {
+          "name": "Open the app",
+          "feeling": 3,
+          "setting": "Desk, 10 a.m.",
+          "doing": "Opens FocusPad from a message",
+          "thinking": "Can I start right now?",
+          "opportunity": "Show one clear starting action"
+        }
+      ]
+    },
+    {
+      "name": "Plan",
+      "scenes": [
+        {
+          "name": "Choose a task",
+          "feeling": 4,
+          "setting": "Desk, three tabs open",
+          "doing": "Types “Draft client header”",
+          "thinking": "I know what to work on",
+          "opportunity": "Keep the title visible"
+        },
+        {
+          "name": "Set timer",
+          "feeling": 2,
+          "setting": "Before a meeting",
+          "doing": "Scrolls through timer presets",
+          "thinking": "How long will this take?",
+          "opportunity": "Suggest the time left before the meeting"
+        }
+      ]
+    },
+    {
+      "name": "Focus",
+      "scenes": [
+        {
+          "name": "Save a draft",
+          "feeling": 5,
+          "setting": "End of a focus block",
+          "doing": "Saves the header and marks the block complete",
+          "thinking": "I have something to send",
+          "opportunity": "Offer to save the next task"
+        }
+      ]
+    }
+  ]
+}
