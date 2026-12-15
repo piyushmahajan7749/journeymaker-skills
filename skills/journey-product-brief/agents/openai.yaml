@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Brief"
+  short_description: "Turn a product idea into a brief with a clear outcome"
+  default_prompt: "Use $journey-product-brief. Narrow our focus timer brief to one first-use scenario."

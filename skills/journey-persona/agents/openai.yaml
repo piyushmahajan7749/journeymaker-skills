@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journey Persona"
+  short_description: "Describe a person, a trigger and a realistic constraint"
+  default_prompt: "Use $journey-persona. Make a persona for a designer with 15 minutes before a call."

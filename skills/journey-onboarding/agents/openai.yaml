@@ -1,0 +1,4 @@
+interface:
+  display_name: "Onboarding Journey"
+  short_description: "Find the first useful result and delays before it"
+  default_prompt: "Use $journey-onboarding. Map a first focus block and decide when to ask for calendar access."

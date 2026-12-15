@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journey Simulation"
+  short_description: "Explore where two plausible choices lead in a journey"
+  default_prompt: "Use $journey-simulation. Simulate a hurried freelancer choosing whether to begin a trial."

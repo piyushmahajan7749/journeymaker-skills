@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journey Experiment"
+  short_description: "Design a test for one risky moment in the journey"
+  default_prompt: "Use $journey-experiment. Test whether a suggested timer helps people save a first draft."

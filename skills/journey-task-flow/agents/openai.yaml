@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Flow"
+  short_description: "Trace a single task through success and recovery"
+  default_prompt: "Use $journey-task-flow. Map rescheduling a meeting when the new slot disappears."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journey Captions"
+  short_description: "Pair visible actions with plausible inner thoughts"
+  default_prompt: "Use $journey-captions. Write copy only for the panel where Nina pauses at the presets."

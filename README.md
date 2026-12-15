@@ -1,6 +1,6 @@
 # JourneyMaker Skills
 
-Map a customer’s first few minutes with your product. Find the moment they might quit and pick one change to test. Start with a Markdown file you can keep, edit or share with your team.
+Start with a free one-page journey. Use the **13 local skills** to map a first visit, follow a purchase, write storyboard panels or test an idea. Two optional skills connect to JourneyMaker for Studio work and research.
 
 **[See a finished overview](skills/journey-overview/assets/example.md)** · [Use the blank template](skills/journey-overview/assets/template.md) · [Connect to JourneyMaker](skills/journeymaker/SETUP.md)
 
@@ -33,6 +33,27 @@ The package contains instructions, templates and example data. There is no insta
 
 For an optional skill, copy its folder to the same skills directory. Invoke it by its folder name with `$` in Codex or `/` in Claude Code. Installation alone grants no access. The [connection guide](skills/journeymaker/SETUP.md) covers sign-in, workspace choices and revocation. The [tool catalog](skills/journeymaker/CATALOG.md) distinguishes staging from the limited production pilot.
 
+## Local skill library
+
+Start with `journey-overview` above or choose any of these twelve skills independently. Copy each folder you want, including its contents, into the same client directory. To install all 15, copy the **contents** of `skills/` into `.agents/skills/` or `.claude/skills/`. Avoid an extra nested `skills/` folder. Restart the session. No JourneyMaker account is needed for the local skills.
+
+| Skill | Use it to | Try this after the skill name |
+| --- | --- | --- |
+| [journey-product-brief](skills/journey-product-brief/SKILL.md) | Turn a product idea into a brief with a clear outcome | Narrow our focus timer brief to one first-use scenario. |
+| [journey-persona](skills/journey-persona/SKILL.md) | Describe a person, a trigger and a realistic constraint | Make a persona for a designer with 15 minutes before a call. |
+| [journey-onboarding](skills/journey-onboarding/SKILL.md) | Find the first useful result and delays before it | Map a first focus block and decide when to ask for calendar access. |
+| [journey-lifecycle](skills/journey-lifecycle/SKILL.md) | Map first value, return triggers and longer-term progress | Why might a writer come back to a saved draft next week? |
+| [journey-sales-flow](skills/journey-sales-flow/SKILL.md) | Trace buyer decisions and gaps between purchase and use | Map a designer trying a tool that a manager has to buy. |
+| [journey-task-flow](skills/journey-task-flow/SKILL.md) | Trace a single task through success and recovery | Map rescheduling a meeting when the new slot disappears. |
+| [journey-storybeats](skills/journey-storybeats/SKILL.md) | Find the turning point and consequence in each stage | Turn a trial signup and first saved draft into story beats. |
+| [journey-scenes](skills/journey-scenes/SKILL.md) | Turn a story beat into a sequence of visible actions | Break choosing a timer into two scenes before a meeting. |
+| [journey-captions](skills/journey-captions/SKILL.md) | Pair visible actions with plausible inner thoughts | Write copy only for the panel where Nina pauses at the presets. |
+| [journey-panel-review](skills/journey-panel-review/SKILL.md) | Check continuity and flag redundant or missing panels | Review these four panels for a missing success signal. |
+| [journey-simulation](skills/journey-simulation/SKILL.md) | Explore where two plausible choices lead in a journey | Simulate a hurried freelancer choosing whether to begin a trial. |
+| [journey-experiment](skills/journey-experiment/SKILL.md) | Design a test for one risky moment in the journey | Test whether a suggested timer helps people save a first draft. |
+
+**Try a sequence** — Give `journey-persona` a brief. Pass the resulting card to `journey-onboarding`. Ask `journey-simulation` to explore one decision in that map, then pass the uncertain moment to `journey-experiment`. In a new session, attach the saved outputs so the next skill has the same context.
+
 ## Optional next steps
 
 - [Request JourneyMaker early access](https://journeymaker.io/contact) to discuss bringing your overview into Studio.
@@ -41,5 +62,11 @@ For an optional skill, copy its folder to the same skills directory. Invoke it b
 You choose whether to submit either form. Neither choice is required for the overview. The skills do not collect addresses, enroll you, or send your draft to either form. [How opt-ins work](OPT-INS.md) · [Privacy](https://journeymaker.io/privacy)
 
 ## Try the handoff
+
+Install `journeymaker` alongside your mapping skill. Start with this request using `$journeymaker` or `/journeymaker`.
+
+> Read journey-overview.md. Prepare a local preview-draft.json. Preserve every row and flag missing feelings. Stop before connecting.
+
+When you have an approved [connection](skills/journeymaker/SETUP.md), name the destination workspace and ask for a saved preview. Review the replacement summary and all scenes before approving. An early-access inquiry does not connect your client.
 
 Compare the [worked overview](skills/journey-overview/assets/example.md) with the [matching import draft](skills/journeymaker/example-draft.json). Follow [the walkthrough](VERIFY.md) to check that your client can prepare a draft without a connection and stop at each optional step.

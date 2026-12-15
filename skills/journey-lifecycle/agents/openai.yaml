@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lifecycle Journey"
+  short_description: "Map first value, return triggers and longer-term progress"
+  default_prompt: "Use $journey-lifecycle. Why might a writer come back to a saved draft next week?"

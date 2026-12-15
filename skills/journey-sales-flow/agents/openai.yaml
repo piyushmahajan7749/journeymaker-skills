@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sales Flow"
+  short_description: "Trace buyer decisions and gaps between purchase and use"
+  default_prompt: "Use $journey-sales-flow. Map a designer trying a tool that a manager has to buy."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journey Scenes"
+  short_description: "Turn a story beat into a sequence of visible actions"
+  default_prompt: "Use $journey-scenes. Break choosing a timer into two scenes before a meeting."

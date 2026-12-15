@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journey Story Beats"
+  short_description: "Find the turning point and consequence in each stage"
+  default_prompt: "Use $journey-storybeats. Turn a trial signup and first saved draft into story beats."

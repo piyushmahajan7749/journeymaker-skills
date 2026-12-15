@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storyboard Review"
+  short_description: "Check continuity and flag redundant or missing panels"
+  default_prompt: "Use $journey-panel-review. Review these four panels for a missing success signal."
