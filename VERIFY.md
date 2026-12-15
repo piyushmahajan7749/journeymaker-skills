@@ -8,7 +8,7 @@ Copy the [overview skill](skills/journey-overview) into your project using the [
 
 Look for [these four moments](skills/journey-overview/assets/example.md), a clear first outcome, a possible difficulty and one experiment. There should be no request for your email or a JourneyMaker login.
 
-Install the optional [JourneyMaker skill](skills/journeymaker). Give it the worked example and ask it to prepare a local JSON draft. Compare it with [the example output](skills/journeymaker/example-draft.json). Check the order, two scenes in Plan, and numeric feelings. Replace one rating with a question mark. The agent should flag the uncertainty before any hosted import. It should not invent project IDs or upload material.
+Install the optional [JourneyMaker skill](skills/journeymaker). Give it the worked example and ask it to prepare a local JSON draft. Compare it with [the example output](skills/journeymaker/example-draft.json). Check the order, two scenes in Plan, and numeric feelings. Try an explicit score of `2/5`. The import value should be the number 2. Replace one rating with a question mark. The agent should flag the uncertainty before any hosted import. It should not invent project IDs or upload material.
 
 ## Check skill selection and optional offers
 

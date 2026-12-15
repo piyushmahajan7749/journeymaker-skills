@@ -20,7 +20,7 @@ When the user wants a first pass, proceed with labeled assumptions. Never turn i
 
 ## Make the page
 
-Use the [template](assets/template.md) and [worked example](assets/example.md). Write one short row per moment, in order. Repeat the stage name when it contains several scenes. Use verbs and observable actions. Keep the person's thought separate from what the product displays. Mark feelings as estimates unless sourced. Leave an unknown rating as a question mark until the user can review it.
+Use the [template](assets/template.md) and [worked example](assets/example.md). Write one short row per moment, in order. Repeat the stage name when it contains several scenes. Use verbs and observable actions. Keep the person's thought separate from what the product displays. Use a bare integer from 1 to 5 in each rated Feeling cell. Put the scale and any estimate labels in Evidence. Keep the header and unaffected rows identical when revising a single moment. Mark feelings as estimates unless sourced. Leave an unknown rating as a question mark until the user can review it.
 
 Identify the first useful outcome, one moment worth fixing and a small comparison with an observable measure. Explain which parts came from evidence. Keep the result to about 400 words or less when practical. For later import, keep the table headings, avoid vertical bars inside cells and use a single line per row.
 
