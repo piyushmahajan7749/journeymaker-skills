@@ -4,6 +4,8 @@ Start with a free one-page journey. Use the **13 local skills** to map a first v
 
 **[See a finished overview](skills/journey-overview/assets/example.md)** · [Use the blank template](skills/journey-overview/assets/template.md) · [Connect to JourneyMaker](skills/journeymaker/SETUP.md)
 
+**Using ChatGPT or Claude on the web?** [Connect your account and test read access](skills/journeymaker/SETUP.md#chatgpt-and-claude-on-the-web). You can skip the local installation steps.
+
 ## Start with one journey
 
 The overview needs no JourneyMaker account, server connection or email address. Your chosen AI client still processes your prompt under its own settings and usage terms. You can also fill out the template by hand.
