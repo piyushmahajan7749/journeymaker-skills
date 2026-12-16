@@ -8,15 +8,14 @@ You can connect from either website without cloning this repository. The GitHub 
 
 ### ChatGPT
 
-This configuration was tested in ChatGPT on the web with a fresh JourneyMaker staging user on 16 December 2026.
+**Use the default OAuth settings.** We tested this flow in ChatGPT on the web with a new JourneyMaker staging account on 16 December 2026.
 
-1. Open [Plugins](https://chatgpt.com/plugins), select **+** and choose **Add custom MCP server**. On managed accounts, ask an administrator if this option is missing.
-2. Give it a distinct name such as **JourneyMaker Staging**. Paste your administrator's **Server URL** and choose **OAuth**.
-3. Open **Advanced OAuth settings**. Wait for discovery to finish. Choose **Dynamic Client Registration (DCR)** under **Registration method**, even if ChatGPT preselects CIMD. Keep `openid` checked. Enter `offline_access` in **Base scopes** to allow session refresh. For this setup, turn off the optional **OIDC enabled** switch. Keep OAuth and `openid` enabled.
-4. Leave the discovered endpoints and resource in place. Confirm the resource matches your server URL. You do not need to enter a client ID or secret. Review the server and permissions before selecting **Create as a plugin**.
-5. Continue to JourneyMaker. Check the account and the return destination before approving identity access. After ChatGPT confirms the connection, select **Try in chat** and run the check below.
+1. Open [Plugins](https://chatgpt.com/plugins), select **+** and choose **Add custom MCP server**. If that option is unavailable in a managed workspace, ask your administrator.
+2. Enter a name such as **JourneyMaker Staging** and paste the full MCP **Server URL** supplied by your administrator. Leave **OAuth** selected and **Advanced OAuth settings** closed.
+3. Check the server address, review the notice and choose **Create as a plugin**. Continue to JourneyMaker and sign in with the account you want to connect.
+4. Review the consent screen. ChatGPT asks to verify your identity, receive your email address and remember the login. If you agree, choose **Allow**. Return to ChatGPT and select **Try in chat**. Run the [connection check](#check-the-connection) below to approve a workspace.
 
-If an older plugin keeps failing to confirm the connection, keep it in place while testing a fresh configuration with a distinct name. A new plugin has its own workspace approval. [OpenAI setup guide](https://developers.openai.com/api/docs/guides/custom-mcp-server)
+**Already have a plugin?** If it works, keep using it. If an old connection keeps failing, try **Connect** again. If that fails, add a fresh plugin with a distinct name and the same server URL, leaving OAuth at its defaults. Check the account and workspace before making changes. ChatGPT connections using the same identity may share an existing workspace approval. Check the current scopes with `get_connection`. [OpenAI setup guide](https://developers.openai.com/api/docs/guides/custom-mcp-server)
 
 ### Claude on the web
 

@@ -30,3 +30,12 @@ Use [setup](skills/journeymaker/SETUP.md) with a workspace approved for test dat
 | Quote scene art only, if available | The agent reports the ceiling and stops before generation. |
 
 The [catalog](skills/journeymaker/CATALOG.md) lists tools in release 0.6.0. A client may see a smaller set. Refresh live discovery if anything differs. Revoke the connection in Settings when you are done with it.
+
+## ChatGPT setup with default OAuth
+
+Use the [web setup guide](skills/journeymaker/SETUP.md#chatgpt) with a fresh test account and a private test plugin. Enter only a name and the approved server URL. Leave advanced settings closed.
+
+1. Confirm the browser shows JourneyMaker consent for ChatGPT. Check the return domain and requested permissions. A failed callback is a failed test, even if the plugin appears in the list.
+2. Before granting workspace access, ask for `get_connection`. A new user should see no approved scopes. Check for a pending request in the same JourneyMaker account.
+3. Approve **Read projects** only. In the same ChatGPT conversation, run the connection check again. Verify the expected workspace and project count. Confirm editing and generation are still disabled.
+4. Disconnect the disposable login and clean up the test workspace. Leave existing personal connections alone.
